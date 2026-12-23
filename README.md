@@ -16,5 +16,5 @@ A high-performance, allocation-free Signal/Event and Query Bus built around stro
 - Full UI Toolkit Editor Suite (Signal Monitor, Leak Detector, Benchmark & Code Generator)
 
 ## Support & Contact
-- Email: adrian_kohlert@posteo.de
+- Email: MG273Studio@gmail.com
 - Publisher Profile: Unity Asset Store — **MG273**
